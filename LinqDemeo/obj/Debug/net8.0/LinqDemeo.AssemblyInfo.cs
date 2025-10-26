@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LinqDemeo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cfdfb2f11d02e2b6712f24e3bf306b370ad95152")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+440536fdd38f93e343ae2abe0c9829ed25c682b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("LinqDemeo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LinqDemeo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

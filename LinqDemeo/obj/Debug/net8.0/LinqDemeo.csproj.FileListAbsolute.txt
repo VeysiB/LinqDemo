@@ -1,0 +1,15 @@
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\bin\Debug\net8.0\LinqDemeo.exe
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\bin\Debug\net8.0\LinqDemeo.deps.json
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\bin\Debug\net8.0\LinqDemeo.runtimeconfig.json
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\bin\Debug\net8.0\LinqDemeo.dll
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\bin\Debug\net8.0\LinqDemeo.pdb
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.AssemblyInfoInputs.cache
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.AssemblyInfo.cs
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.csproj.CoreCompileInputs.cache
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.sourcelink.json
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.dll
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\refint\LinqDemeo.dll
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.pdb
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\LinqDemeo.genruntimeconfig.cache
+C:\Users\Veysi\source\repos\LinqDemeo\LinqDemeo\obj\Debug\net8.0\ref\LinqDemeo.dll
